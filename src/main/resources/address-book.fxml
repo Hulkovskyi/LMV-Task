@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ua.contactledger.LedgerController" stylesheets="@ledger.css" styleClass="workspace" spacing="14">
+    <padding><Insets top="20" right="20" bottom="18" left="20"/></padding>
+    <HBox spacing="10" alignment="CENTER_LEFT" minHeight="35">
+        <Label text="Адресна книга" styleClass="app-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="add" text="Додати контакт" onAction="#addContact" styleClass="accent"/>
+    </HBox>
+    <TextField fx:id="search" promptText="Ім’я або телефон" accessibleText="Пошук контактів" onKeyPressed="#searchKeys"/>
+    <TableView fx:id="entries" accessibleText="Список контактів" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="names" text="Ім’я" prefWidth="180"/>
+            <TableColumn fx:id="phones" text="Телефон" prefWidth="150"/>
+        </columns>
+        <placeholder><Label fx:id="tableEmpty" text="Контактів поки немає" styleClass="muted"/></placeholder>
+    </TableView>
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <Label fx:id="count" styleClass="muted"/>
+        <Label fx:id="status" styleClass="muted"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <HBox fx:id="actions" spacing="8" visible="false" managed="false">
+            <Button fx:id="edit" text="Редагувати" onAction="#editContact"/>
+            <Button fx:id="delete" text="Видалити" onAction="#removeContact" styleClass="danger"/>
+        </HBox>
+    </HBox>
+</VBox>

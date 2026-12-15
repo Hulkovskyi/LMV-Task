@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@ledger.css" styleClass="dialog" spacing="12">
+    <Label fx:id="heading" text="Новий контакт" styleClass="dialog-title"/>
+    <VBox spacing="5">
+        <Label text="Ім’я"/>
+        <TextField fx:id="name" accessibleText="Ім’я" onAction="#save"/>
+    </VBox>
+    <VBox spacing="5">
+        <Label text="Телефон"/>
+        <TextField fx:id="phone" accessibleText="Телефон" promptText="+380…" onAction="#save"/>
+    </VBox>
+    <Label fx:id="error" visible="false" managed="false" wrapText="true" styleClass="danger-text"/>
+    <HBox spacing="8" alignment="CENTER_RIGHT">
+        <Button text="Скасувати" cancelButton="true" onAction="#close"/>
+        <Button text="Зберегти" defaultButton="true" onAction="#save" styleClass="accent"/>
+    </HBox>
+</VBox>

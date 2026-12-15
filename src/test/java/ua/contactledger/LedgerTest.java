@@ -19,7 +19,7 @@ class LedgerTest {
         Contact c = example();
         assertTrue(c.matches(" ЛІСОВА "));
         assertTrue(c.matches("670001234"));
-        assertTrue(c.matches("EXAMPLE.INVALID"));
+        assertFalse(c.matches("EXAMPLE.INVALID"));
         assertFalse(c.matches("Київ"));
     }
 

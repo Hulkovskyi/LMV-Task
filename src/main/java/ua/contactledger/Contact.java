@@ -18,7 +18,7 @@ record Contact(UUID id, String name, String phone, String email, String address,
     boolean matches(String query) {
         String q = trim(query).toLowerCase(Locale.ROOT);
         if (q.isEmpty()) return true;
-        if (name.toLowerCase(Locale.ROOT).contains(q) || email.toLowerCase(Locale.ROOT).contains(q)
+        if (name.toLowerCase(Locale.ROOT).contains(q)
                 || phone.toLowerCase(Locale.ROOT).contains(q)) return true;
         if (!q.matches("[+0-9(). -]+")) return false;
         String digits = q.replaceAll("[^0-9]", "");
