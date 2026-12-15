@@ -1,0 +1,38 @@
+.root {
+    -fx-font-family: "System"; -fx-font-size: 14px;
+    -fx-base: #fffaf2; -fx-accent: #5f4f8e;
+    -fx-focus-color: #5f4f8e; -fx-faint-focus-color: #5f4f8e32;
+}
+.label { -fx-text-fill: #21313a; }
+.sidebar { -fx-background-color: #182a35; -fx-padding: 24 18 18 18; }
+.app-title { -fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #fff9ed; }
+.count, .list-empty { -fx-text-fill: #c4d5dc; }
+.count { -fx-font-size: 12px; }
+.sidebar .text-field { -fx-background-color: #fffaf2; -fx-prompt-text-fill: #56666c; }
+.text-field, .text-area { -fx-background-radius: 7; -fx-text-fill: #21313a; }
+.text-field { -fx-padding: 9 11; }
+.sidebar .list-view { -fx-background-color: #182a35; -fx-background-insets: 0; -fx-padding: 0; }
+.sidebar .list-view:focused { -fx-border-color: #76a1b6; -fx-border-radius: 7; }
+.sidebar .list-cell { -fx-background-color: transparent; -fx-background-radius: 6; -fx-padding: 10 11; }
+.sidebar .list-cell:filled:hover { -fx-background-color: #254352; }
+.sidebar .list-cell:filled:selected { -fx-background-color: #335265; }
+.row-name { -fx-text-fill: #ffffff; -fx-font-weight: bold; }
+.row-sub { -fx-text-fill: #c4d5dc; -fx-font-size: 12px; }
+.surface, .surface > .viewport { -fx-background-color: #faf6ef; -fx-background-insets: 0; }
+.workspace { -fx-padding: 32 34 24 34; }
+.page-title { -fx-font-size: 32px; -fx-font-weight: bold; }
+.field-caption { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #53616a; }
+.fact-value { -fx-font-size: 16px; }
+.fact { -fx-padding: 12 0; -fx-border-color: #dfd7cc transparent transparent transparent; }
+.muted { -fx-text-fill: #53616a; }
+.error { -fx-text-fill: #9c2c27; }
+.button { -fx-padding: 8 14; -fx-font-weight: bold; -fx-background-radius: 7; -fx-border-radius: 7; -fx-border-width: 1; -fx-cursor: hand; }
+.button:focused { -fx-border-color: #5f4f8e; }
+.button.accent { -fx-background-color: #a4432c; -fx-text-fill: white; }
+.button.accent:hover, .button.accent:armed { -fx-background-color: #813220; }
+.sidebar .button.accent:focused { -fx-border-color: #ffe2a9; }
+.button.outline { -fx-background-color: #fffaf2; -fx-text-fill: #21313a; -fx-border-color: #b4aaa0; }
+.button.outline:hover { -fx-background-color: #eee6dc; }
+.button.outline:focused, .button.danger:focused { -fx-border-color: #5f4f8e; }
+.button.danger { -fx-background-color: transparent; -fx-text-fill: #9c2c27; }
+.button.danger:hover { -fx-background-color: #fae5df; }
